@@ -18,7 +18,7 @@ const AdminNavbar = () => {
       case '/admin/dashboard':
         return 'Bonjour Dashboard';
       case '/admin/users':
-        return 'Gére Utilisateurs';
+        return 'Gérer les Utilisateurs';
       case '/admin/students':
         return 'Bonjour Étudiants';
       case '/admin/notes':
