@@ -26,7 +26,7 @@ const AdminSidebar = () => {
   const isActive = (path) => location.pathname === path;
 
   return (
-    <div className={`fixed left-0 top-0 h-full bg-white dark:bg-gray-800 shadow-lg transition-all duration-300 z-30 ${
+    <div className={`fixed left-0 top-0 h-full bg-white dark:bg-slate-950 shadow-lg transition-all duration-300 z-30 ${
       sidebarCollapsed ? 'w-16' : 'w-64'
     }`}>
       {/* Header */}
