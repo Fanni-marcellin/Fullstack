@@ -21,7 +21,7 @@ const AdminNavbar = () => {
       case '/admin/users':
         return 'Gérer les Utilisateurs';
       case '/admin/students':
-        return 'Bonjour Étudiants';
+        return 'Étudiants';
       case '/admin/notes':
         return 'Bonjour Notes';
       case '/admin/classes':
@@ -51,7 +51,7 @@ const AdminNavbar = () => {
   return (
     <>
       <header className="bg-white dark:bg-gray-800 shadow-sm border-b border-gray-200 dark:border-gray-700">
-        <div className="flex items-center justify-between px-6 py-4">
+        <div className="flex items-center justify-between px-4 py-2.5">
           {/* Page Title */}
           <div>
             <h1 className="text-2xl font-semibold text-gray-800 dark:text-white">
