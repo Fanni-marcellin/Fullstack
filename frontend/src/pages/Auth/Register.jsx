@@ -62,7 +62,7 @@ const Register = () => {
             Créer un compte
           </h2>
           <p className="mt-2 text-sm text-gray-600 dark:text-gray-400">
-            Rejoignez notre plateforme de gestion
+            Rejoignez notre plateforme de gestion de la RH
           </p>
         </div>
 
