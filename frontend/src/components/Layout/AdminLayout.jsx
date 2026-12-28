@@ -3,6 +3,7 @@ import AdminSidebar from '../Sidebar/AdminSidebar';
 import AdminNavbar from '../Navbar/AdminNavbar';
 import { useTheme } from '../../context/ThemeContext';
 
+//Layout admin
 const AdminLayout = () => {
   const { sidebarCollapsed } = useTheme();
 

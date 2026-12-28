@@ -10,6 +10,7 @@ const AdminNavbar = () => {
   const [showProfileModal, setShowProfileModal] = useState(false);
   const profileMenuRef = useRef(null);
 
+  // Test de la branche feature-payments
   // Get page title based on current route
   const getPageTitle = () => {
     const path = location.pathname;
