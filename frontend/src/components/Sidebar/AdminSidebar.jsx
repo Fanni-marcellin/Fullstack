@@ -17,7 +17,7 @@ const AdminSidebar = () => {
 
   const menuItems = [
     { icon: MdDashboard, label: 'Dashboard', path: '/admin/dashboard' },
-    { icon: MdPeople, label: 'Gérer Utilisateurs', path: '/admin/users' },
+    { icon: MdPeople, label: 'Gére Utilisateurs', path: '/admin/users' },
     { icon: MdSchool, label: 'Étudiants', path: '/admin/students' },
     { icon: MdGrade, label: 'Notes', path: '/admin/notes' },
     { icon: MdClass, label: 'Classes', path: '/admin/classes' },
@@ -30,10 +30,10 @@ const AdminSidebar = () => {
       sidebarCollapsed ? 'w-16' : 'w-64'
     }`}>
       {/* Header */}
-      <div className="flex items-center justify-between p-4 border-b border-gray-200 dark:border-gray-700">
+      <div className="flex items-center justify-between p-4 border-b border-gray-200 dark:border-gray-950">
         {!sidebarCollapsed && (
           <h2 className="text-xl font-bold text-gray-800 dark:text-white">
-            Admin Panel
+            Admin
           </h2>
         )}
         <button
@@ -46,7 +46,7 @@ const AdminSidebar = () => {
 
       {/* Navigation */}
       <nav className="mt-6">
-        <ul className="space-y-2 px-4">
+        <ul className="space-y-1 px-4">
           {menuItems.map((item) => {
             const Icon = item.icon;
             return (
@@ -56,7 +56,7 @@ const AdminSidebar = () => {
                   className={`flex items-center px-3 py-3 rounded-lg transition-colors ${
                     isActive(item.path)
                       ? 'bg-blue-100 dark:bg-blue-900 text-blue-600 dark:text-blue-300'
-                      : 'text-gray-700 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-700'
+                      : 'text-gray-700 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-800'
                   }`}
                   title={sidebarCollapsed ? item.label : ''}
                 >
@@ -75,7 +75,7 @@ const AdminSidebar = () => {
       <div className="absolute bottom-4 left-0 right-0 px-4">
         <button
           onClick={toggleTheme}
-          className="w-full flex items-center justify-center px-3 py-3 rounded-lg hover:bg-gray-100 dark:hover:bg-gray-700 transition-colors"
+          className="w-full flex items-center justify-center px-3 py-3 rounded-lg hover:bg-gray-100 dark:hover:bg-gray-900 transition-colors"
           title={sidebarCollapsed ? (isDark ? 'Mode clair' : 'Mode sombre') : ''}
         >
           {isDark ? (
